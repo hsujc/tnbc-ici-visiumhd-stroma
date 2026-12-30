@@ -1,0 +1,17 @@
+# local configuration and inputs (never commit)
+config/config.sh
+workflow/spaceranger_samples.tsv
+*CONFIDENTIAL*
+# data and outputs
+*.h5
+*.h5ad
+*.rds
+*.RData
+*.Rhistory
+*.csv.gz
+*.png
+*.pdf
+*.xlsx
+results/
+figures/*/
+public/

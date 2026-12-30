@@ -1,0 +1,3 @@
+set	source	subtype	expected_int	genes
+Elyada_iCAF	Elyada et al. Cancer Discov 2019 (PMID 31197017), Methods: human iCAF signature	iCAF	two-sided	IL6,PDGFRA,CFD,PLA2G2A,HAS1,CXCL2,CCL2,CLU,EMP1,LMNA
+Elyada_myCAF	Elyada et al. Cancer Discov 2019 (PMID 31197017), Methods: human myCAF signature	myCAF	negative	TAGLN,ACTA2,MMP11,PDGFRB,HOPX,POSTN

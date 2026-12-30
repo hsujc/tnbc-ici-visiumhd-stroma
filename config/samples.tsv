@@ -1,0 +1,11 @@
+code	assay	response
+P1	visium_hd	pCR
+P2	visium_hd	pCR
+P3	visium_hd	non-pCR
+P4	visium_hd	non-pCR
+P5-pre	bulk_rnaseq	pCR
+P1-pre	bulk_rnaseq	pCR
+P4-pre	bulk_rnaseq	non-pCR
+P6-pre	bulk_rnaseq	non-pCR
+QC1-pre	bulk_rnaseq	excluded_QC
+QC2-pre	bulk_rnaseq	excluded_QC

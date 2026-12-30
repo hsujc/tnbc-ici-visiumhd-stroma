@@ -1,0 +1,5 @@
+code	fastq_prefix	slide	area	cytaimage	image	version
+P1	<fastq_prefix>	<slide_serial>	<A1|D1>	<cytassist.tif>	<he.jpg>	3.1.3
+P2	<fastq_prefix>	<slide_serial>	<A1|D1>	<cytassist.tif>	<he.jpg>	4.1.0
+P3	<fastq_prefix>	<slide_serial>	<A1|D1>	<cytassist.tif>	<he.jpg>	3.1.3
+P4	<fastq_prefix>	<slide_serial>	<A1|D1>	<cytassist.tif>	<he.jpg>	3.1.3
